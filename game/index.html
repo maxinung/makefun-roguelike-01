@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tideglass — a drowned-conservatory deckbuilder</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="backdrop" aria-hidden="true">
+    <div class="arch arch-a"></div>
+    <div class="arch arch-b"></div>
+    <div class="arch arch-c"></div>
+    <div class="ray ray-a"></div>
+    <div class="ray ray-b"></div>
+    <div class="motes" id="motes"></div>
+    <div class="floor-glow"></div>
+  </div>
+  <header id="topbar"></header>
+  <main id="screen"></main>
+  <div id="fx" aria-hidden="true"></div>
+  <div id="overlay" hidden></div>
+  <footer id="hintbar"></footer>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
